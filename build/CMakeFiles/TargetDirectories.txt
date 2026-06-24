@@ -1,0 +1,5 @@
+D:/file_for_vscode/c_code/Gomoku/build/CMakeFiles/Gomoku.dir
+D:/file_for_vscode/c_code/Gomoku/build/CMakeFiles/edit_cache.dir
+D:/file_for_vscode/c_code/Gomoku/build/CMakeFiles/rebuild_cache.dir
+D:/file_for_vscode/c_code/Gomoku/build/CMakeFiles/Gomoku_autogen_timestamp_deps.dir
+D:/file_for_vscode/c_code/Gomoku/build/CMakeFiles/Gomoku_autogen.dir

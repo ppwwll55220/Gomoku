@@ -1,0 +1,8 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource prefix="/sounds">
+        <file alias="move.wav">sounds/move.wav</file>
+        <file alias="win.wav">sounds/win.wav</file>
+        <file alias="lose.wav">sounds/lose.wav</file>
+    </qresource>
+</RCC>
