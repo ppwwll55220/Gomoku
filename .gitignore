@@ -39,3 +39,25 @@ local.properties
 *.swo
 *~
 .DS_Store
+
+# 新增：Node依赖（解决你刚才一堆node_modules警告）
+node_modules/
+package-lock.json
+yarn.lock
+
+# 新增：VSCode 工程缓存
+.vscode/
+*.code-workspace
+.cache/
+
+# 新增：编译中间临时文件
+*.out
+*.so
+*.dSYM/
+tmp/
+temp/
+
+# 新增：系统缓存、压缩包
+*.rar
+*.7z
+Thumbs.db
